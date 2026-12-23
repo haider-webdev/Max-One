@@ -1,0 +1,6 @@
+{
+  "name": "MAX ONE",
+  "description": "Private multi-company business management workspace prototype for projects, finances, employees, and daily operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
